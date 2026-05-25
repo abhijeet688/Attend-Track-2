@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+  AttendTrack — Chrome Extension Update Manifest
+  Recruitment Cell | Mapping Talent Globally
+
+  HOW TO USE:
+  1. Host this file at a stable public URL (e.g. https://yoursite.com/attendtrack/updates.xml)
+  2. Replace YOUR_EXTENSION_ID below with your actual Extension ID from chrome://extensions
+  3. Replace YOUR_HOSTING_URL with the URL where you host attendtrack.crx
+  4. When releasing a new version:
+       a. Update "version" in manifest.json  (e.g. "1.0.1")
+       b. Re-pack the extension using the same .pem key → new .crx file
+       c. Upload the new .crx to your hosting URL
+       d. Update the version= attribute below to match manifest.json
+       e. Chrome will auto-update all employees within a few hours
+-->
+<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
+  <app appid='fhalpfgnhilgbhbecjhjpffgjpiblmoi'>
+    <updatecheck
+      codebase='https://github.com/abhijeet688/Attend-Track-2.git/attendtrack.crx'
+      version='1.0.0'
+    />
+  </app>
+</gupdate>
